@@ -29,4 +29,5 @@ I'm also experimenting with translation, English phonetics and small automation 
 ## Connect
 
 - Website: [hoctap-hieu.pages.dev](https://hoctap-hieu.pages.dev)
-- Telegram: [@BAHIEU123](https://t.me/BAHIEU123)
+- Telegram: [@bahieu123](https://t.me/bahieu123)
+- Facebook: [phanbahieuu123](https://www.facebook.com/phanbahieuu123).
